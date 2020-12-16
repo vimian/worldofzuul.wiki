@@ -10,8 +10,3 @@ Velkommen til logbogen.
 ### Uge 48: https://docs.google.com/document/d/1P8ehChXUK8V24VQglhe6APER0I444xoOYqSZo-jVNlU/edit?usp=sharing
 ### Uge 49: https://docs.google.com/document/d/1VNS-nuQmkrDufe2UOFyiTPe957WZEW6B4qBDnt1mJGU/edit?usp=sharing
 ### Uge 50: https://docs.google.com/document/d/1jSMNbpM5f5E5VgMU1LJUdq8qVgVqYVEr2rL3peXVcyY/edit?usp=sharing
-### Uge 51: 
-### Uge 52: 
-### Uge 53: 
-### Uge 54:
-### Uge 55: 
